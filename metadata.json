@@ -1,0 +1,8 @@
+{
+  "name": "Prakriti Ayurvedic Spa",
+  "description": "A tranquil Ayurvedic wellness sanctuary honoring the nature within through ancient wisdom and luxury treatments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
